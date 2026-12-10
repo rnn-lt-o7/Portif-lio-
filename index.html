@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional: suporte técnico, informática, organização de dados e desenvolvimento web.">
+  <title>Portfólio | Tecnologia e Suporte</title>
+  <style>
+    :root { --bg:#0b1220; --panel:#121e31; --text:#eef4ff; --muted:#a9b8ce; --accent:#56b4ff; --line:#263852; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:linear-gradient(135deg,#0b1220,#101b2d); color:var(--text); line-height:1.65; }
+    .wrap { width:min(100% - 36px, 980px); margin:auto; }
+    header { padding:22px 0; border-bottom:1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    .brand { font-weight:800; letter-spacing:.4px; color:var(--text); }
+    .brand span { color:var(--accent); }
+    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:.95rem; }
+    nav a:hover { color:var(--accent); }
+    .hero { padding:82px 0 62px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.08; margin:14px 0 18px; max-width:760px; }
+    .lead { color:var(--muted); font-size:1.12rem; max-width:680px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:9px; background:var(--accent); color:#07111f; text-decoration:none; font-weight:700; }
+    .btn.secondary { background:transparent; color:var(--text); border:1px solid var(--line); }
+    section { padding:38px 0; }
+    h2 { font-size:1.8rem; margin:0 0 18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { background:rgba(18,30,49,.88); border:1px solid var(--line); border-radius:14px; padding:22px; }
+    .card h3 { margin:0 0 8px; color:var(--accent); }
+    .card p, .about { color:var(--muted); margin:0; }
+    .taglist { display:flex; flex-wrap:wrap; gap:9px; margin-top:16px; }
+    .tag { border:1px solid var(--line); border-radius:30px; padding:6px 11px; color:var(--muted); font-size:.9rem; }
+    .contact { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:26px; }
+    footer { color:var(--muted); border-top:1px solid var(--line); padding:24px 0 36px; font-size:.9rem; }
+    @media(max-width:600px) { nav a { margin:0 12px 0 0; } .hero { padding-top:58px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="brand">PORTFÓLIO<span>.</span></div>
+        <div>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Tecnologia • Informática • Suporte</div>
+      <h1>Soluções práticas para o seu dia a dia digital.</h1>
+      <p class="lead">Conhecimentos em informática, suporte técnico, manutenção de computadores, organização de informações e desenvolvimento web. Compromisso com comunicação clara, atenção aos detalhes e aprendizado contínuo.</p>
+      <div class="actions">
+        <a class="btn" href="#contato">Entrar em contato</a>
+        <a class="btn secondary" href="#servicos">Conhecer serviços</a>
+      </div>
+    </section>
+
+3    <section id="servicos">
+      <h2>Serviços e habilidades</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Suporte técnico</h3>
+          <p>Auxílio com tarefas de informática, configuração básica e identificação de problemas em computadores.</p>
+        </article>
+        <article class="card">
+          <h3>Manutenção de computadores</h3>
+          <p>Conhecimentos em montagem, manutenção e diagnóstico básico de desktops e notebooks.</p>
+        </article>
+        <article class="card">
+          <h3>Organização de dados</h3>
+          <p>Digitação, atualização de cadastros, organização de arquivos e conferência de informações.</p>
+        </article>
+        <article class="card">
+          <h3>Desenvolvimento web</h3>
+          <p>Conhecimentos iniciais em desenvolvimento web e interesse em criar e aprimorar soluções digitais.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p class="about">Sou uma pessoa dedicada, organizada e com facilidade para aprender novas ferramentas. Tenho conhecimentos em informática e experiência prática com dispositivos como celulares, notebooks e computadores desktop. Busco oportunidades para contribuir com responsabilidade, seguir instruções e entregar um trabalho bem feito.</p>
+      <div class="taglist">
+        <span class="tag">Informática</span><span class="tag">Suporte técnico</span>
+        <span class="tag">Manutenção de PCs</span><span class="tag">Desenvolvimento web</span>
+        <span class="tag">Digitação</span><span class="tag">Organização de dados</span>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="contact">
+        <h2>Vamos conversar?</h2>
+        <p class="about">Estou disponível para conversar sobre projetos e oportunidades de trabalho remoto.</p>
+        <p class="about" style="margin-top:12px">
+          Email: renanleitecfelipe@gmail.com <br>
+          Whatsap: (83)99824-7571
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Portfólio profissional • Tecnologia e informática</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
